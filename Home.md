@@ -5,8 +5,8 @@ Welcome to the alien-biomes wiki!
 ### Sky Asteroids
 * Generates Above y=256
 * Many Small Asteroids
-** Ice Asteroids (10%)
-** Stony Asteroids (70%)
+* * Ice Asteroids (10%)
+* * Stony Asteroids (70%)
 ** Metallic Asteroids (10%)
 ** Carbonaceous Asteroids (10%)
 * New Blocks:
