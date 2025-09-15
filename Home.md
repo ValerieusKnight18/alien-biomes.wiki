@@ -2,7 +2,7 @@ Welcome to the alien-biomes wiki!
 # Planned Features
 ## Biomes
 ### Sky Islands
-### Sky Asteroids
+### Sky Asteroids (**v0.1**)
 * Generates Above y=256
 * Many Small Asteroids
   * Ice Asteroids (10%)
