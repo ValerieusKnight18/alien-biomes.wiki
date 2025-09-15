@@ -1,4 +1,5 @@
 Welcome to the alien-biomes wiki!
+#Implemented Features
 # Planned Features
 ## Biomes
 ### Sky Islands
@@ -16,5 +17,10 @@ Welcome to the alien-biomes wiki!
   * Carbonaceous Chondrite
 ### Crater Desert
 * Colorful Sand (multiple variants?)
+* Craters
+  * Occasionally contain meteorites
 ### Alien Jungle
+* Multiple tree types
+* Potentially multiple biomes/subbiomes that are stacked ontop of each other
 ### Fungal Colony
+* Large interconnected mushrooms
