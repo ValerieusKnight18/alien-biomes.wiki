@@ -7,12 +7,12 @@ Welcome to the alien-biomes wiki!
 * Many Small Asteroids
   * Ice Asteroids (10%)
   * Stony Asteroids (70%)
-** Metallic Asteroids (10%)
-** Carbonaceous Asteroids (10%)
+  * Metallic Asteroids (10%)
+  * Carbonaceous Asteroids (10%)
 * New Blocks:
-** Smooth Stony Chondrite
-** (Rough) Stony Chondrite
-** Carbonaceous Chondrite
+  * Smooth Stony Chondrite
+  * (Rough) Stony Chondrite
+  * Carbonaceous Chondrite
 ### Crater Desert
 ### Alien Jungle
 ### Fungal Colony
